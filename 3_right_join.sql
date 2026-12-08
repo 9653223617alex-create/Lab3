@@ -3,7 +3,6 @@ SELECT
     w.address,
     w.capacity,
     w.manager,
-    p.placement_id,
     p.warehouse_id AS placement_warehouse_id,
     p.product_code,
     p.packages_count,
@@ -12,4 +11,4 @@ SELECT
     p.is_received
 FROM warehouses w
 RIGHT JOIN placement p ON w.warehouse_id = p.warehouse_id
-ORDER BY p.placement_id;
+ORDER BY p.warehouse_id, p.product_code;
