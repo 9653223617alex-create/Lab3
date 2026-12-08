@@ -3,7 +3,6 @@ SELECT
     w.address,
     w.capacity,
     w.manager,
-    p.placement_id,
     p.product_code,
     p.packages_count,
     p.shipment_date,
